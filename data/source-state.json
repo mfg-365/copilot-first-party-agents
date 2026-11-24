@@ -5,7 +5,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/researcher-agent",
     "updated": "2026-02-19",
-    "checkedAt": "2026-11-16T22:19:09.113Z"
+    "checkedAt": "2026-11-24T00:03:43.587Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-researcher": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-researcher",
@@ -13,15 +13,15 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/faq-researcher",
     "updated": "2025-10-31",
-    "checkedAt": "2026-11-16T22:19:09.365Z"
+    "checkedAt": "2026-11-24T00:03:43.967Z"
   },
   "https://support.microsoft.com/en-US/Microsoft-365-Copilot/get-started-with-researcher-in-microsoft-365-copilot": {
     "url": "https://support.microsoft.com/en-US/Microsoft-365-Copilot/get-started-with-researcher-in-microsoft-365-copilot",
     "title": "Get started with Researcher in Microsoft Copilot | Microsoft Support",
     "status": 200,
     "finalUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot",
-    "updated": "2026-11-10",
-    "checkedAt": "2026-11-16T22:19:09.496Z"
+    "updated": "2026-11-19",
+    "checkedAt": "2026-11-24T00:03:44.232Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2025/03/25/introducing-researcher-and-analyst-in-microsoft-365-copilot/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/03/25/introducing-researcher-and-analyst-in-microsoft-365-copilot/",
@@ -29,7 +29,7 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2025/03/25/introducing-researcher-and-analyst-in-microsoft-365-copilot/",
     "updated": "2025-03-26",
-    "checkedAt": "2026-11-16T22:19:16.254Z"
+    "checkedAt": "2026-11-24T00:03:50.337Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2025/06/02/researcher-and-analyst-are-now-generally-available-in-microsoft-365-copilot/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/06/02/researcher-and-analyst-are-now-generally-available-in-microsoft-365-copilot/",
@@ -37,31 +37,31 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2025/06/02/researcher-and-analyst-are-now-generally-available-in-microsoft-365-copilot/",
     "updated": "2025-06-02",
-    "checkedAt": "2026-11-16T22:19:20.995Z"
+    "checkedAt": "2026-11-24T00:03:55.242Z"
   },
   "https://support.microsoft.com/en-US/Microsoft-365-Copilot/get-started-with-analyst-in-microsoft-365-copilot": {
     "url": "https://support.microsoft.com/en-US/Microsoft-365-Copilot/get-started-with-analyst-in-microsoft-365-copilot",
     "title": "Get started with Analyst in Microsoft Copilot | Microsoft Support",
     "status": 200,
     "finalUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-analyst-in-microsoft-365-copilot",
-    "updated": "2026-11-06",
-    "checkedAt": "2026-11-16T22:19:21.231Z"
+    "updated": "2026-11-18",
+    "checkedAt": "2026-11-24T00:03:55.475Z"
   },
   "https://support.microsoft.com/en-US/Microsoft-365-Copilot/agents-built-by-microsoft": {
     "url": "https://support.microsoft.com/en-US/Microsoft-365-Copilot/agents-built-by-microsoft",
     "title": "Agents built by Microsoft | Microsoft Support",
     "status": 200,
     "finalUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/agents-built-by-microsoft",
-    "updated": "2026-10-30",
-    "checkedAt": "2026-11-16T22:19:21.431Z"
+    "updated": "2026-11-18",
+    "checkedAt": "2026-11-24T00:03:55.608Z"
   },
   "https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams": {
     "url": "https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams",
     "title": "Set up Facilitator in Microsoft Teams - Microsoft Teams | Microsoft Learn",
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams",
-    "updated": "2026-08-13",
-    "checkedAt": "2026-11-16T22:19:21.481Z"
+    "updated": "2026-11-04",
+    "checkedAt": "2026-11-24T00:03:55.883Z"
   },
   "https://learn.microsoft.com/en-us/microsoftteams/rooms/facilitator-teams-rooms": {
     "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/facilitator-teams-rooms",
@@ -69,7 +69,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoftteams/rooms/facilitator-teams-rooms",
     "updated": "2025-03-18",
-    "checkedAt": "2026-11-16T22:19:21.544Z"
+    "checkedAt": "2026-11-24T00:03:56.018Z"
   },
   "https://learn.microsoft.com/en-us/purview/ai-teams-facilitator": {
     "url": "https://learn.microsoft.com/en-us/purview/ai-teams-facilitator",
@@ -77,7 +77,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/purview/ai-teams-facilitator",
     "updated": "2026-05-01",
-    "checkedAt": "2026-11-16T22:19:21.651Z"
+    "checkedAt": "2026-11-24T00:03:56.147Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/18/microsoft-365-copilot-enabling-human-agent-teams/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/18/microsoft-365-copilot-enabling-human-agent-teams/",
@@ -85,23 +85,23 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2025/09/18/microsoft-365-copilot-enabling-human-agent-teams/",
     "updated": "2025-09-18",
-    "checkedAt": "2026-11-16T22:19:26.321Z"
+    "checkedAt": "2026-11-24T00:04:02.003Z"
   },
   "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams": {
     "url": "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
     "title": "Manage Interpreter agent for your organization - Microsoft Teams | Microsoft Learn",
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
-    "updated": "2026-09-21",
-    "checkedAt": "2026-11-16T22:19:26.355Z"
+    "updated": "2026-11-17",
+    "checkedAt": "2026-11-24T00:04:02.229Z"
   },
   "https://support.microsoft.com/office/interpreter-in-microsoft-teams-meetings-c7efe2bb-535d-42ab-a5c4-d2d91619b46d": {
     "url": "https://support.microsoft.com/office/interpreter-in-microsoft-teams-meetings-c7efe2bb-535d-42ab-a5c4-d2d91619b46d",
     "title": "Interpreter in Microsoft Teams meetings and calls | Microsoft Support",
     "status": 200,
     "finalUrl": "https://support.microsoft.com/en-us/teams/copilot/interpreter-in-microsoft-teams-meetings-and-calls",
-    "updated": "2026-09-24",
-    "checkedAt": "2026-11-16T22:19:26.534Z"
+    "updated": "2026-11-19",
+    "checkedAt": "2026-11-24T00:04:02.638Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2025/03/05/new-sales-agents-accessible-in-microsoft-365-copilot-help-teams-close-more-deals-faster/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/03/05/new-sales-agents-accessible-in-microsoft-365-copilot-help-teams-close-more-deals-faster/",
@@ -109,7 +109,7 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2025/03/05/new-sales-agents-accessible-in-microsoft-365-copilot-help-teams-close-more-deals-faster/",
     "updated": "2025-03-05",
-    "checkedAt": "2026-11-16T22:19:29.319Z"
+    "checkedAt": "2026-11-24T00:04:05.497Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/powering-frontier-transformation-with-copilot-and-agents/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/powering-frontier-transformation-with-copilot-and-agents/",
@@ -117,7 +117,7 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/03/09/powering-frontier-transformation-with-copilot-and-agents/",
     "updated": "2026-03-09",
-    "checkedAt": "2026-11-16T22:19:33.938Z"
+    "checkedAt": "2026-11-24T00:04:07.788Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/wordexcelppt-agents": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/wordexcelppt-agents",
@@ -125,7 +125,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/wordexcelppt-agents",
     "updated": "2026-03-26",
-    "checkedAt": "2026-11-16T22:19:34.245Z"
+    "checkedAt": "2026-11-24T00:04:08.080Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-wordexcelppt-agents": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-wordexcelppt-agents",
@@ -133,7 +133,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/faq-wordexcelppt-agents",
     "updated": "2025-11-18",
-    "checkedAt": "2026-11-16T22:19:34.506Z"
+    "checkedAt": "2026-11-24T00:04:08.323Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-copilot-agents-integrated-apps?view=o365-worldwide": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-copilot-agents-integrated-apps?view=o365-worldwide",
@@ -141,7 +141,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps?view=o365-worldwide",
     "updated": "2026-07-09",
-    "checkedAt": "2026-11-16T22:19:34.742Z"
+    "checkedAt": "2026-11-24T00:04:08.667Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings?view=o365-worldwide": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings?view=o365-worldwide",
@@ -149,7 +149,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-settings?view=o365-worldwide",
     "updated": "2026-09-03",
-    "checkedAt": "2026-11-16T22:19:35.043Z"
+    "checkedAt": "2026-11-24T00:04:08.924Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/employee-self-service/overview": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/employee-self-service/overview",
@@ -157,7 +157,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/employee-self-service/overview",
     "updated": "2026-03-16",
-    "checkedAt": "2026-11-16T22:19:35.317Z"
+    "checkedAt": "2026-11-24T00:04:09.356Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/workflows-environment-workflows-agents": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/workflows-environment-workflows-agents",
@@ -165,7 +165,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/workflows-environment-workflows-agents",
     "updated": "2026-09-01",
-    "checkedAt": "2026-11-16T22:19:35.674Z"
+    "checkedAt": "2026-11-24T00:04:09.559Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/responsible-ai/flow-builder-responsible-ai-faq": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/responsible-ai/flow-builder-responsible-ai-faq",
@@ -173,7 +173,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/flow-builder-responsible-ai-faq",
     "updated": "2025-09-19",
-    "checkedAt": "2026-11-16T22:19:35.821Z"
+    "checkedAt": "2026-11-24T00:04:09.821Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/workforce-insights-agent": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/workforce-insights-agent",
@@ -181,7 +181,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/workforce-insights-agent",
     "updated": "2026-06-24",
-    "checkedAt": "2026-11-16T22:19:36.068Z"
+    "checkedAt": "2026-11-24T00:04:10.128Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/announcing-the-new-work-iq-apis/",
@@ -189,7 +189,7 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/announcing-the-new-work-iq-apis/",
     "updated": "2026-06-02",
-    "checkedAt": "2026-11-16T22:19:41.833Z"
+    "checkedAt": "2026-11-24T00:04:14.075Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/blog/2025/05/19/introducing-microsoft-365-copilot-tuning-multi-agent-orchestration-and-more-from-microsoft-build-2025/": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/05/19/introducing-microsoft-365-copilot-tuning-multi-agent-orchestration-and-more-from-microsoft-build-2025/",
@@ -197,7 +197,7 @@
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2025/05/19/introducing-microsoft-365-copilot-tuning-multi-agent-orchestration-and-more-from-microsoft-build-2025/",
     "updated": "2025-05-19",
-    "checkedAt": "2026-11-16T22:19:47.653Z"
+    "checkedAt": "2026-11-24T00:04:21.018Z"
   },
   "https://learn.microsoft.com/en-us/microsoftteams/set-up-channel-agent-teams": {
     "url": "https://learn.microsoft.com/en-us/microsoftteams/set-up-channel-agent-teams",
@@ -205,7 +205,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/microsoftteams/set-up-channel-agent-teams",
     "updated": "2025-09-17",
-    "checkedAt": "2026-11-16T22:19:47.817Z"
+    "checkedAt": "2026-11-24T00:04:21.230Z"
   },
   "https://learn.microsoft.com/en-us/purview/ai-teams-channel-agent": {
     "url": "https://learn.microsoft.com/en-us/purview/ai-teams-channel-agent",
@@ -213,7 +213,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/purview/ai-teams-channel-agent",
     "updated": "2026-05-01",
-    "checkedAt": "2026-11-16T22:19:47.996Z"
+    "checkedAt": "2026-11-24T00:04:21.423Z"
   },
   "https://learn.microsoft.com/en-us/viva/engage/ai-technology-with-viva-engage/agents-community-network-deployment-config": {
     "url": "https://learn.microsoft.com/en-us/viva/engage/ai-technology-with-viva-engage/agents-community-network-deployment-config",
@@ -221,7 +221,7 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/viva/engage/community-agent",
     "updated": "2026-10-08",
-    "checkedAt": "2026-11-16T22:19:48.371Z"
+    "checkedAt": "2026-11-24T00:04:21.911Z"
   },
   "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview-deployment-steps": {
     "url": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview-deployment-steps",
@@ -229,214 +229,214 @@
     "status": 200,
     "finalUrl": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview-deployment-steps",
     "updated": "2025-11-27",
-    "checkedAt": "2026-11-16T22:19:48.452Z"
+    "checkedAt": "2026-11-24T00:04:22.264Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-ai-learning-advisor": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-ai-learning-advisor",
     "title": "Use the AI Learning Advisor template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-ai-learning-advisor",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-ai-learning-advisor",
     "updated": "2026-05-18",
-    "checkedAt": "2026-11-16T22:19:48.532Z"
+    "checkedAt": "2026-11-24T00:04:22.561Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-career-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-career-coach",
     "title": "Create a Career Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-career-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-career-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:48.684Z"
+    "checkedAt": "2026-11-24T00:04:22.829Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-corporate-communications": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-corporate-communications",
     "title": "Create a Corporate Communications agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-corporate-communications",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-corporate-communications",
     "updated": "2025-12-01",
-    "checkedAt": "2026-11-16T22:19:48.761Z"
+    "checkedAt": "2026-11-24T00:04:23.032Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-customer-insight": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-customer-insight",
     "title": "Create a Customer Insights agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-customer-insight",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-customer-insight",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:48.904Z"
+    "checkedAt": "2026-11-24T00:04:23.213Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-executive-briefing": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-executive-briefing",
     "title": "Use the Executive Briefing Agent template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-executive-briefing",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-executive-brief",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:48.968Z"
+    "checkedAt": "2026-11-24T00:04:23.503Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-idea-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-idea-coach",
     "title": "Create an Idea Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-idea-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-idea-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:49.035Z"
+    "checkedAt": "2026-11-24T00:04:24.048Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-interview-questions": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-interview-questions",
     "title": "Create an Interview Question Assistant agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-interview-questions",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-interview-questions",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:49.220Z"
+    "checkedAt": "2026-11-24T00:04:24.221Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-learning-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-learning-coach",
     "title": "Create a Learning Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-learning-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-learning-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:49.426Z"
+    "checkedAt": "2026-11-24T00:04:24.413Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-meeting-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-meeting-coach",
     "title": "Create a Meeting Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-meeting-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-meeting-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:49.569Z"
+    "checkedAt": "2026-11-24T00:04:24.648Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-my-company-policy": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-my-company-policy",
     "title": "Use the My Company Policy template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-my-company-policy",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-my-company-policy",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:49.624Z"
+    "checkedAt": "2026-11-24T00:04:24.902Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-personal-news-digest": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-personal-news-digest",
     "title": "Use the Personal News Digest template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-personal-news-digest",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-personal-news-digest",
     "updated": "2026-07-06",
-    "checkedAt": "2026-11-16T22:19:49.683Z"
+    "checkedAt": "2026-11-24T00:04:25.253Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-plan-my-day": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-plan-my-day",
     "title": "Use the Plan My Day template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-plan-my-day",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-plan-my-day",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:49.761Z"
+    "checkedAt": "2026-11-24T00:04:25.591Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-project-delta-digest": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-project-delta-digest",
     "title": "Use the Project Delta Digest template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-project-delta-digest",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-project-delta-digest",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:49.822Z"
+    "checkedAt": "2026-11-24T00:04:25.825Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-prompt-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-prompt-coach",
     "title": "Create a Prompt Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-prompt-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-prompt-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:49.891Z"
+    "checkedAt": "2026-11-24T00:04:26.197Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-rfp-assistant": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-rfp-assistant",
     "title": "Create a Request for Proposal generator agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-rfp-assistant",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-request-for-proposal-assistant",
     "updated": "2025-12-01",
-    "checkedAt": "2026-11-16T22:19:49.941Z"
+    "checkedAt": "2026-11-24T00:04:26.379Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-quiz-tutor": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-quiz-tutor",
     "title": "Create a Quiz Tutor agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-quiz-tutor",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-quiz-tutor",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:50.037Z"
+    "checkedAt": "2026-11-24T00:04:26.702Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-scrum-assistant": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-scrum-assistant",
     "title": "Create a Scrum Assistant agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-scrum-assistant",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-scrum-assistant",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:50.088Z"
+    "checkedAt": "2026-11-24T00:04:26.958Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-sme-finder": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-sme-finder",
     "title": "Use the SME Finder template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-sme-finder",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-expert-finder",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:50.138Z"
+    "checkedAt": "2026-11-24T00:04:27.163Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-status-update-agent": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-status-update-agent",
     "title": "Use the Status Update Agent template to build an agent | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-status-update-agent",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-status-update-agent",
     "updated": "2026-05-06",
-    "checkedAt": "2026-11-16T22:19:50.214Z"
+    "checkedAt": "2026-11-24T00:04:27.369Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-text-translator": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-text-translator",
     "title": "Create a Text Translator agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-text-translator",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-text-translator",
     "updated": "2025-12-01",
-    "checkedAt": "2026-11-16T22:19:50.339Z"
+    "checkedAt": "2026-11-24T00:04:27.587Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-writing-coach": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-writing-coach",
     "title": "Create a Writing Coach agent from a template | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-writing-coach",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-template-writing-coach",
     "updated": "2025-09-11",
-    "checkedAt": "2026-11-16T22:19:50.392Z"
+    "checkedAt": "2026-11-24T00:04:27.765Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder",
     "title": "Agent Builder overview | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-builder",
     "updated": "2026-11-12",
-    "checkedAt": "2026-11-16T22:19:50.440Z"
+    "checkedAt": "2026-11-24T00:04:27.953Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents",
     "title": "Build agents in Agent Builder | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents",
     "updated": "2026-11-16",
-    "checkedAt": "2026-11-16T22:19:50.506Z"
+    "checkedAt": "2026-11-24T00:04:28.289Z"
   },
   "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents": {
     "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents",
     "title": "Share and manage agents built in Agent Builder | Microsoft Learn",
     "status": 200,
-    "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents",
+    "finalUrl": "https://learn.microsoft.com/en-us/plugins/agent-builder-share-manage-agents",
     "updated": "2026-11-12",
-    "checkedAt": "2026-11-16T22:19:50.573Z"
+    "checkedAt": "2026-11-24T00:04:28.536Z"
   },
   "https://support.microsoft.com/en-US/Microsoft-365-Copilot/build-your-own-agent-with-microsoft-365-copilot": {
     "url": "https://support.microsoft.com/en-US/Microsoft-365-Copilot/build-your-own-agent-with-microsoft-365-copilot",
     "title": "Build your own agent with Microsoft Copilot | Microsoft Support",
     "status": 200,
     "finalUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/build-your-own-agent-with-microsoft-365-copilot",
-    "updated": "2026-11-10",
-    "checkedAt": "2026-11-16T22:19:50.704Z"
+    "updated": "2026-11-18",
+    "checkedAt": "2026-11-24T00:04:28.761Z"
   },
   "https://www.microsoft.com/en-us/microsoft-365/roadmap": {
     "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap",
-    "title": "AI at Work Roadmap | Microsoft 365",
+    "title": "Microsoft Copilot Roadmap | Microsoft 365",
     "status": 200,
     "finalUrl": "https://www.microsoft.com/en-us/microsoft-365/roadmap",
     "updated": "",
-    "checkedAt": "2026-11-16T22:19:52.004Z"
+    "checkedAt": "2026-11-24T00:04:31.275Z"
   }
 }
